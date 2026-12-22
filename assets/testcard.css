@@ -47,8 +47,8 @@ div.testcard {
   background-size: cover;
   
   /* Landscape. */
-  width: 100vw;
-  height: 56.24vw;
+  width: 50vw;
+  height: calc(50vw * 0.75);
   
   /* Portrait. */
   max-width: 177.778vh;
